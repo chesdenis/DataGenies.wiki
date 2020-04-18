@@ -1,1 +1,1 @@
-Welcome to the DataGenies.AspNetCore wiki!
+Welcome to the DataGenies wiki!
